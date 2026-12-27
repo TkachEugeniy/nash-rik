@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Наш рік</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Tiny5&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="svit"></canvas>
+
+<div id="panel" hidden>
+  <div class="tablychka" id="imena"></div>
+  <div class="spysok" id="spysok"></div>
+  <div class="tablychka ul-tab" id="ul-tab" hidden></div>
+</div>
+
+<div id="verh">
+  <button class="mala" id="kn-muz" hidden aria-label="Музика">♪</button>
+  <button class="mala" id="kn-zvuk" aria-label="Звуки" hidden></button>
+  <button class="mala" id="kn-mova" aria-label="Мова" hidden>EN</button>
+</div>
+
+<div id="dii" hidden></div>
+
+<div id="pult" hidden>
+  <div class="hrestovyna">
+    <button data-k="KeyW" aria-label="Вгору">▲</button>
+    <button data-k="KeyA" aria-label="Вліво">◀</button>
+    <button data-k="KeyD" aria-label="Вправо">▶</button>
+    <button data-k="KeyS" aria-label="Вниз">▼</button>
+  </div>
+  <button id="kn-pirn" class="knopka">ПІРНУТИ</button>
+</div>
+
+<div id="zastavka">
+  <h1 class="nazva" id="nazva"></h1>
+  <p class="pidzag" id="pidzag"></p>
+  <button class="knopka" id="kn-start"></button>
+  <button class="knopka bila mala-kn" id="kn-mova2">EN</button>
+  <p class="zav" id="zav"></p>
+</div>
+
+<div id="misyats" class="modal" hidden></div>
+<div id="spogad" class="modal" hidden></div>
+<div id="fynal" hidden></div>
+<div id="ulyub" class="modal" hidden></div>
+
+<audio id="muz" loop preload="none"></audio>
+
+<script src="dani.js"></script>
+<script src="gra.js"></script>
+</body>
+</html>
